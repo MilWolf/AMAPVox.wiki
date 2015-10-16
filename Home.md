@@ -5,6 +5,10 @@ Welcome to the AMAPVox wiki!
 ## 3D viewer
 [URL=http://www.hostingpics.net/viewer.php?id=132803Capturedu20151016144431.png][IMG]http://img15.hostingpics.net/pics/132803Capturedu20151016144431.png[/IMG][/URL]
 
+[url=http://www.hostingpics.net/viewer.php?id=132803Capturedu20151016144431.png][img]http://img15.hostingpics.net/thumbs/mini_132803Capturedu20151016144431.png[/img][/url]
+
+[URL=http://www.hostingpics.net/viewer.php?id=132803Capturedu20151016144431.png][IMG]http://img15.hostingpics.net/thumbs/mini_132803Capturedu20151016144431.png[/IMG][/URL]
+
 Voxel space, isolated tree, transmittance:
 ![](http://img15.hostingpics.net/pics/621331Capturedu20151016143315.png)
 
