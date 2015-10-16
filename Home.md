@@ -10,3 +10,7 @@ Voxel space, isolated tree, transmittance:
 
 Voxel space, isolated tree, plant area density:
 ![](http://img15.hostingpics.net/pics/252232Capturedu20151016141234.png)
+
+Rasters:
+![](http://img15.hostingpics.net/pics/132803Capturedu20151016144431.png)
+![](http://img15.hostingpics.net/pics/487024Capturedu20151016150528.png)
