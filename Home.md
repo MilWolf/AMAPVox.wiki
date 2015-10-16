@@ -2,6 +2,8 @@ Welcome to the AMAPVox wiki!
 
 # Screenshots
 
+## 3D viewer
+
 Voxel space, isolated tree, transmittance:
 ![](http://img15.hostingpics.net/pics/621331Capturedu20151016143315.png)
 
@@ -14,3 +16,8 @@ Point cloud :
 Rasters:
 ![](http://img15.hostingpics.net/pics/132803Capturedu20151016144431.png)
 ![](http://img15.hostingpics.net/pics/487024Capturedu20151016150528.png)
+
+## Charts
+
+## GUI
+
