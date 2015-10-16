@@ -5,7 +5,7 @@ Welcome to the AMAPVox wiki!
 ## 3D viewer
 
 Voxel space, isolated tree, transmittance:
-[dsdsd](![](http://img15.hostingpics.net/thumbs/mini_621331Capturedu20151016143315.png))
+[![](http://img15.hostingpics.net/thumbs/mini_621331Capturedu20151016143315.png)](dsdsd)
 
 Voxel space, isolated tree, plant area density:
 ![](http://img15.hostingpics.net/pics/252232Capturedu20151016141234.png)
