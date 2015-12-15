@@ -3,15 +3,18 @@
 
 <p><h3>Step 1, install git:</h3></p>
 
-Linux : 
+Linux :
+
 `apt-get install git`
 
 Windows:
+
 <a href="https://git-scm.com/download/win">Download git</a>
 
 <p><h3>Step 2, create local repository :</h3></p>
 
 ->Create folder for the local repository
+
 Linux :
 
 `mkdir /home/myfolder && cd $_`
@@ -19,12 +22,16 @@ Linux :
 ->Initialize new git repository:
 
 Windows/Linux :
-Open console and from the folder you created before, enter command:
+
+Open console and, from the folder you created before, enter command:
+
 `git init .`
 
 <p><h3>Step 3, get remote repository:</h3></p>
-Enter command: 
+Enter following command:
+
 `git pull http://amap-dev.cirad.fr/git/voxelidar.git`
+
 Enter your amap-dev credentials when required
 
 <h2>Screenshots</h2>
